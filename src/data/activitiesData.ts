@@ -1,0 +1,478 @@
+import type { Activity } from '../types/activity';
+
+export const ACTIVITIES_DATA: Activity[] = [
+  // PARIS ACTIVITIES
+  {
+    id: 'act-paris-1',
+    cityId: 'paris',
+    name: 'Skip-the-Line Louvre Museum Masterpieces Tour',
+    category: 'culture',
+    description: 'Explore the world’s largest art museum guided past the Mona Lisa, Venus de Milo, and the grand Denon Wing.',
+    image: 'https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=800&q=80',
+    durationHours: 3,
+    costUSD: 45,
+    rating: 4.8,
+    locationName: 'Rue de Rivoli, 75001 Paris',
+    tags: ['Art', 'History', 'Iconic', 'Museum']
+  },
+  {
+    id: 'act-paris-2',
+    cityId: 'paris',
+    name: 'Sunset Eiffel Tower Summit & Champagne',
+    category: 'sightseeing',
+    description: 'Ascend to the top deck of the Eiffel Tower for panoramic twilight views across the illuminated Paris skyline.',
+    image: 'https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?auto=format&fit=crop&w=800&q=80',
+    durationHours: 2.5,
+    costUSD: 55,
+    rating: 4.9,
+    locationName: 'Champ de Mars, 5 Av. Anatole France',
+    tags: ['Views', 'Romantic', 'Landmark']
+  },
+  {
+    id: 'act-paris-3',
+    cityId: 'paris',
+    name: 'Artisanal Bakery & Pastry Walking Tour in Le Marais',
+    category: 'food',
+    description: 'Taste authentic warm croissants, delicate macarons, éclairs, and artisanal cheeses in the historic Marais district.',
+    image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80',
+    durationHours: 2.5,
+    costUSD: 60,
+    rating: 4.9,
+    locationName: 'Le Marais, 75004 Paris',
+    tags: ['Culinary', 'Pastries', 'Walking Tour']
+  },
+  {
+    id: 'act-paris-4',
+    cityId: 'paris',
+    name: 'Romantic Seine River Evening Cruise',
+    category: 'sightseeing',
+    description: 'Glide under historic bridges past Notre-Dame and the illuminated monuments with live classical commentary.',
+    image: 'https://images.unsplash.com/photo-1520939817895-060bdef4ad1b?auto=format&fit=crop&w=800&q=80',
+    durationHours: 1.5,
+    costUSD: 25,
+    rating: 4.7,
+    locationName: 'Port de la Bourdonnais',
+    tags: ['Scenic', 'Boat Cruise', 'Nightlife']
+  },
+
+  // TOKYO ACTIVITIES
+  {
+    id: 'act-tokyo-1',
+    cityId: 'tokyo',
+    name: 'Tsukiji Outer Market Morning Street Food Safari',
+    category: 'food',
+    description: 'Sample fresh sashimi skewers, tamagoyaki, wagyu bites, and matcha desserts with a local culinary guide.',
+    image: 'https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=800&q=80',
+    durationHours: 2.5,
+    costUSD: 50,
+    rating: 4.9,
+    locationName: 'Tsukiji, Chuo City, Tokyo',
+    tags: ['Seafood', 'Market', 'Local Bites']
+  },
+  {
+    id: 'act-tokyo-2',
+    cityId: 'tokyo',
+    name: 'Historic Senso-ji Temple & Asakusa Rickshaw Ride',
+    category: 'culture',
+    description: 'Walk through the iconic Kaminarimon gate and discover traditional Asakusa craft shops and incense rituals.',
+    image: 'https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?auto=format&fit=crop&w=800&q=80',
+    durationHours: 2,
+    costUSD: 35,
+    rating: 4.8,
+    locationName: 'Asakusa, Taito City, Tokyo',
+    tags: ['Heritage', 'Shrine', 'Photography']
+  },
+  {
+    id: 'act-tokyo-3',
+    cityId: 'tokyo',
+    name: 'Shibuya Sky Twilight Observation Deck Experience',
+    category: 'sightseeing',
+    description: 'Take in 360-degree open-air views of the Shibuya Scramble Crossing and Mount Fuji at golden hour.',
+    image: 'https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=800&q=80',
+    durationHours: 1.5,
+    costUSD: 22,
+    rating: 4.9,
+    locationName: 'Shibuya Scramble Square, Tokyo',
+    tags: ['Skyline', 'Modern', 'Observation Deck']
+  },
+  {
+    id: 'act-tokyo-4',
+    cityId: 'tokyo',
+    name: 'Akihabara Retro Gaming & Anime Explorer',
+    category: 'entertainment',
+    description: 'Delve into multi-floor arcades, rare retro games, collectibles, and themed cafés in Electric Town.',
+    image: 'https://images.unsplash.com/photo-1528164344705-475426879c0d?auto=format&fit=crop&w=800&q=80',
+    durationHours: 3,
+    costUSD: 30,
+    rating: 4.7,
+    locationName: 'Sotokanda, Chiyoda City, Tokyo',
+    tags: ['Pop Culture', 'Gaming', 'Subculture']
+  },
+
+  // ROME ACTIVITIES
+  {
+    id: 'act-rome-1',
+    cityId: 'rome',
+    name: 'Colosseum Underground & Arena Floor VIP Access',
+    category: 'culture',
+    description: 'Walk directly through the gladiators’ gate onto the arena floor and explore subterranean chambers.',
+    image: 'https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=800&q=80',
+    durationHours: 3,
+    costUSD: 65,
+    rating: 4.9,
+    locationName: 'Piazza del Colosseo, Rome',
+    tags: ['Ancient History', 'VIP Access', 'Monument']
+  },
+  {
+    id: 'act-rome-2',
+    cityId: 'rome',
+    name: 'Vatican Museums, Sistine Chapel & St. Peter’s Basilica',
+    category: 'culture',
+    description: 'Marvel at Michelangelo’s ceiling frescoes and Raphael’s Rooms with an expert art historian.',
+    image: 'https://images.unsplash.com/photo-1531572753322-ad063cecc140?auto=format&fit=crop&w=800&q=80',
+    durationHours: 3.5,
+    costUSD: 70,
+    rating: 4.8,
+    locationName: 'Viale Vaticano, 00165 Roma',
+    tags: ['Renaissance Art', 'Vatican', 'History']
+  },
+  {
+    id: 'act-rome-3',
+    cityId: 'rome',
+    name: 'Handmade Pasta & Tiramisù Masterclass with Wine',
+    category: 'food',
+    description: 'Learn the secrets of making fresh tagliatelle and creamy tiramisù in a cozy Trastevere kitchen atelier.',
+    image: 'https://images.unsplash.com/photo-1543429776-2782fc8e1acd?auto=format&fit=crop&w=800&q=80',
+    durationHours: 3,
+    costUSD: 75,
+    rating: 4.9,
+    locationName: 'Trastevere, Rome',
+    tags: ['Cooking Class', 'Culinary', 'Wine']
+  },
+  {
+    id: 'act-rome-4',
+    cityId: 'rome',
+    name: 'Trevi Fountain, Pantheon & Piazza Navona Evening Walk',
+    category: 'sightseeing',
+    description: 'Toss a coin into Trevi Fountain and admire Rome’s floodlit fountains, Baroque architecture, and artisan gelaterias.',
+    image: 'https://images.unsplash.com/photo-1529260830199-42c24126f198?auto=format&fit=crop&w=800&q=80',
+    durationHours: 2,
+    costUSD: 20,
+    rating: 4.8,
+    locationName: 'Piazza di Trevi, Rome',
+    tags: ['Walking Tour', 'Piazza', 'Gelato']
+  },
+
+  // NEW YORK ACTIVITIES
+  {
+    id: 'act-ny-1',
+    cityId: 'new-york',
+    name: 'Central Park Bicycle Tour & Hidden Architectural Gems',
+    category: 'nature',
+    description: 'Ride across Bethesda Terrace, Strawberry Fields, Bow Bridge, and the Conservatory Water on guided cruiser bikes.',
+    image: 'https://images.unsplash.com/photo-1534430480872-3498386e7856?auto=format&fit=crop&w=800&q=80',
+    durationHours: 2,
+    costUSD: 40,
+    rating: 4.8,
+    locationName: 'Central Park, New York',
+    tags: ['Outdoors', 'Cycling', 'Parks']
+  },
+  {
+    id: 'act-ny-2',
+    cityId: 'new-york',
+    name: 'Broadway Evening Musical Performance',
+    category: 'entertainment',
+    description: 'Experience premier theatrical artistry and show-stopping musical numbers in the world-famous theater district.',
+    image: 'https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=800&q=80',
+    durationHours: 3,
+    costUSD: 110,
+    rating: 4.9,
+    locationName: 'Times Square & Theater District, NY',
+    tags: ['Theater', 'Nightlife', 'Broadway']
+  },
+  {
+    id: 'act-ny-3',
+    cityId: 'new-york',
+    name: 'The High Line & Chelsea Market Tasting Walk',
+    category: 'food',
+    description: 'Stroll along the elevated rail garden then taste gourmet lobster rolls, artisanal tacos, and chocolates.',
+    image: 'https://images.unsplash.com/photo-1576085898323-218337e3e43c?auto=format&fit=crop&w=800&q=80',
+    durationHours: 2.5,
+    costUSD: 55,
+    rating: 4.8,
+    locationName: 'Meatpacking District & Chelsea, NY',
+    tags: ['Food Tour', 'Architecture', 'Urban Nature']
+  },
+  {
+    id: 'act-ny-4',
+    cityId: 'new-york',
+    name: 'Summit One Vanderbilt Immersive Sky Experience',
+    category: 'sightseeing',
+    description: 'Step into reflective mirrored rooms floating 1,000 feet above Manhattan with sweeping views of the Empire State.',
+    image: 'https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=800&q=80',
+    durationHours: 2,
+    costUSD: 48,
+    rating: 4.9,
+    locationName: '45 E 42nd St, New York',
+    tags: ['Skyline', 'Modern Art', 'Views']
+  },
+
+  // BALI ACTIVITIES
+  {
+    id: 'act-bali-1',
+    cityId: 'bali',
+    name: 'Ubud Jungle Swing & Tegallalang Terraces Sunrise',
+    category: 'adventure',
+    description: 'Soar high above lush palm jungle canopies and trek across emerald terraced hillsides bathed in morning mist.',
+    image: 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80',
+    durationHours: 4,
+    costUSD: 35,
+    rating: 4.8,
+    locationName: 'Tegallalang, Ubud, Bali',
+    tags: ['Nature', 'Instagram', 'Adventure']
+  },
+  {
+    id: 'act-bali-2',
+    cityId: 'bali',
+    name: 'Mount Batur Sunrise Volcano Hike & Hot Springs',
+    category: 'adventure',
+    description: 'Trek up the volcanic caldera under star-filled skies to witness dawn breaking over Mount Agung, followed by thermal baths.',
+    image: 'https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=800&q=80',
+    durationHours: 6,
+    costUSD: 45,
+    rating: 4.9,
+    locationName: 'Kintamani, Bangli, Bali',
+    tags: ['Trekking', 'Sunrise', 'Hot Springs']
+  },
+  {
+    id: 'act-bali-3',
+    cityId: 'bali',
+    name: 'Uluwatu Sunset Cliff Temple & Kecak Fire Dance',
+    category: 'culture',
+    description: 'Perched 70 meters above crashing surf, witness the rhythmic chanting and hypnotic drama of the traditional Kecak dance.',
+    image: 'https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=800&q=80',
+    durationHours: 3,
+    costUSD: 25,
+    rating: 4.9,
+    locationName: 'Pecatu, South Kuta, Bali',
+    tags: ['Tradition', 'Ocean Views', 'Performance']
+  },
+  {
+    id: 'act-bali-4',
+    cityId: 'bali',
+    name: 'Nusa Penida Snorkeling & Manta Ray Excursion',
+    category: 'nature',
+    description: 'Speedboat to crystal clear bays to snorkel alongside majestic manta rays, sea turtles, and vibrant coral reefs.',
+    image: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=800&q=80',
+    durationHours: 7,
+    costUSD: 60,
+    rating: 4.8,
+    locationName: 'Nusa Penida Island, Bali',
+    tags: ['Snorkeling', 'Marine Life', 'Islands']
+  },
+
+  // CAPE TOWN ACTIVITIES
+  {
+    id: 'act-ct-1',
+    cityId: 'cape-town',
+    name: 'Table Mountain Aerial Cableway & Summit Hike',
+    category: 'nature',
+    description: 'Glide up in rotating glass cable cars to explore panoramic floral plateau walkways and ocean cliffs.',
+    image: 'https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=800&q=80',
+    durationHours: 3,
+    costUSD: 30,
+    rating: 4.9,
+    locationName: 'Table Mountain National Park',
+    tags: ['Mountain', 'Panoramic', 'Hiking']
+  },
+  {
+    id: 'act-ct-2',
+    cityId: 'cape-town',
+    name: 'Boulders Beach African Penguin Sanctuary Walk',
+    category: 'nature',
+    description: 'Stroll along sheltered wooden boardwalks right beside wild African penguins nesting along sheltered granite cove beaches.',
+    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80',
+    durationHours: 2.5,
+    costUSD: 25,
+    rating: 4.8,
+    locationName: 'Simon’s Town, Cape Town',
+    tags: ['Wildlife', 'Beach', 'Iconic']
+  },
+  {
+    id: 'act-ct-3',
+    cityId: 'cape-town',
+    name: 'Cape Winelands Tasting in Stellenbosch & Franschhoek',
+    category: 'food',
+    description: 'Savor world-class Pinotage and Chenin Blanc paired with artisanal cheeses surrounded by dramatic Cape Dutch estates.',
+    image: 'https://images.unsplash.com/photo-1576485290814-1c72aa4bbb8e?auto=format&fit=crop&w=800&q=80',
+    durationHours: 6,
+    costUSD: 65,
+    rating: 4.9,
+    locationName: 'Stellenbosch, Western Cape',
+    tags: ['Wine Tasting', 'Gastronomy', 'Countryside']
+  },
+
+  // KYOTO ACTIVITIES
+  {
+    id: 'act-kyoto-1',
+    cityId: 'kyoto',
+    name: 'Fushimi Inari-Taisha Thousand Torii Gate Morning Walk',
+    category: 'culture',
+    description: 'Hike through thousands of vermilion torii gates winding up the sacred mountain slopes surrounded by tranquil cedar forests.',
+    image: 'https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80',
+    durationHours: 2.5,
+    costUSD: 20,
+    rating: 4.9,
+    locationName: 'Fushimi Ward, Kyoto',
+    tags: ['Shrine', 'Spiritual', 'Photography']
+  },
+  {
+    id: 'act-kyoto-2',
+    cityId: 'kyoto',
+    name: 'Arashiyama Bamboo Grove & Tenryu-ji Zen Gardens',
+    category: 'nature',
+    description: 'Walk amidst towering jade bamboo stalks and contemplate 14th-century landscaped Zen pond gardens.',
+    image: 'https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=800&q=80',
+    durationHours: 3,
+    costUSD: 25,
+    rating: 4.8,
+    locationName: 'Ukyo Ward, Kyoto',
+    tags: ['Bamboo', 'Zen', 'Gardens']
+  },
+  {
+    id: 'act-kyoto-3',
+    cityId: 'kyoto',
+    name: 'Traditional Machiya Tea Ceremony & Matcha Ritual',
+    category: 'culture',
+    description: 'Learn the graceful philosophies and delicate preparation of ceremonial Uji matcha from a licensed tea master in Gion.',
+    image: 'https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=800&q=80',
+    durationHours: 1.5,
+    costUSD: 40,
+    rating: 4.9,
+    locationName: 'Gion District, Kyoto',
+    tags: ['Matcha', 'Tea Ceremony', 'Tradition']
+  },
+
+  // BARCELONA ACTIVITIES
+  {
+    id: 'act-bcn-1',
+    cityId: 'barcelona',
+    name: 'Fast-Track Sagrada Família Tower & Nave Tour',
+    category: 'culture',
+    description: 'Admire the kaleidoscopic stained-glass light filtering through Antoni Gaudí’s towering organic stone forest.',
+    image: 'https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=800&q=80',
+    durationHours: 2.5,
+    costUSD: 48,
+    rating: 4.9,
+    locationName: 'C/ de Mallorca, 401, 08013 Barcelona',
+    tags: ['Gaudí', 'Architecture', 'UNESCO']
+  },
+  {
+    id: 'act-bcn-2',
+    cityId: 'barcelona',
+    name: 'Park Güell Monumental Zone Guided Exploration',
+    category: 'sightseeing',
+    description: 'Stroll across mosaic serpentine benches overlooking the Mediterranean, dragon stairways, and fairytale porter lodges.',
+    image: 'https://images.unsplash.com/photo-1583422409516-2895a77efded?auto=format&fit=crop&w=800&q=80',
+    durationHours: 2,
+    costUSD: 30,
+    rating: 4.7,
+    locationName: 'Gràcia, 08024 Barcelona',
+    tags: ['Mosaics', 'Views', 'Parks']
+  },
+  {
+    id: 'act-bcn-3',
+    cityId: 'barcelona',
+    name: 'El Born & Gothic Quarter Tapas & Vermouth Crawl',
+    category: 'food',
+    description: 'Taste Iberian jamón, patatas bravas, pan con tomate, and local house vermouth in century-old bodega taverns.',
+    image: 'https://images.unsplash.com/photo-1523531294919-4bcd7c65e216?auto=format&fit=crop&w=800&q=80',
+    durationHours: 3,
+    costUSD: 58,
+    rating: 4.9,
+    locationName: 'Barri Gòtic & El Born, Barcelona',
+    tags: ['Tapas', 'Vermouth', 'Old Town']
+  },
+
+  // AMSTERDAM ACTIVITIES
+  {
+    id: 'act-ams-1',
+    cityId: 'amsterdam',
+    name: 'Canal Open-Boat Cruise with Dutch Cheese & Wine',
+    category: 'sightseeing',
+    description: 'Sail through romantic UNESCO canal rings on a historic eco-boat while enjoying aged gouda and wine pairings.',
+    image: 'https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?auto=format&fit=crop&w=800&q=80',
+    durationHours: 1.5,
+    costUSD: 32,
+    rating: 4.8,
+    locationName: 'Singel Canal, Amsterdam',
+    tags: ['Canals', 'Boat Cruise', 'Wine & Cheese']
+  },
+  {
+    id: 'act-ams-2',
+    cityId: 'amsterdam',
+    name: 'Rijksmuseum Guided Masterpieces & Vermeer Gallery',
+    category: 'culture',
+    description: 'Stand in awe before Rembrandt’s The Night Watch and exquisite Golden Age paintings with an art historian.',
+    image: 'https://images.unsplash.com/photo-1534351590666-13e3e96b5017?auto=format&fit=crop&w=800&q=80',
+    durationHours: 2.5,
+    costUSD: 42,
+    rating: 4.8,
+    locationName: 'Museumplein 1, 1071 XX Amsterdam',
+    tags: ['Museum', 'Rembrandt', 'Art']
+  },
+  {
+    id: 'act-ams-3',
+    cityId: 'amsterdam',
+    name: 'Jordaan Hidden Courtyards & Café Bike Tour',
+    category: 'nature',
+    description: 'Pedal like a true local through charming canal bridges, hidden hofjes (gardens), and cozy brown cafés.',
+    image: 'https://images.unsplash.com/photo-1584003564911-a7a321c84e1c?auto=format&fit=crop&w=800&q=80',
+    durationHours: 2.5,
+    costUSD: 35,
+    rating: 4.7,
+    locationName: 'Jordaan, Amsterdam',
+    tags: ['Cycling', 'Hidden Gems', 'Neighborhood']
+  },
+
+  // BANFF ACTIVITIES
+  {
+    id: 'act-banff-1',
+    cityId: 'banff',
+    name: 'Lake Louise & Moraine Lake Glacial Canoe Experience',
+    category: 'nature',
+    description: 'Paddle a classic red cedar canoe across surreal turquoise glacial waters framed by the towering Valley of the Ten Peaks.',
+    image: 'https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=800&q=80',
+    durationHours: 3,
+    costUSD: 70,
+    rating: 4.9,
+    locationName: 'Lake Louise & Moraine Lake, Alberta',
+    tags: ['Glacier', 'Canoeing', 'Rockies']
+  },
+  {
+    id: 'act-banff-2',
+    cityId: 'banff',
+    name: 'Banff Sulphur Mountain Gondola & Skywalk Boardwalk',
+    category: 'sightseeing',
+    description: 'Ride to 7,486 feet for 360-degree views of six mountain ranges, Bow Valley, and the historic weather observatory.',
+    image: 'https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80',
+    durationHours: 2.5,
+    costUSD: 52,
+    rating: 4.8,
+    locationName: 'Mountain Ave, Banff, AB',
+    tags: ['Gondola', 'Views', 'Alpine']
+  },
+  {
+    id: 'act-banff-3',
+    cityId: 'banff',
+    name: 'Johnston Canyon Upper Falls & Ink Pots Hike',
+    category: 'adventure',
+    description: 'Hike through deep limestone gorge catwalks past roaring waterfalls to vibrant natural mineral spring pools.',
+    image: 'https://images.unsplash.com/photo-1532274402911-5a369e4c4bb5?auto=format&fit=crop&w=800&q=80',
+    durationHours: 4,
+    costUSD: 25,
+    rating: 4.9,
+    locationName: 'Bow Valley Parkway, Banff',
+    tags: ['Waterfalls', 'Hiking', 'Canyons']
+  }
+];
