@@ -273,7 +273,12 @@ export class GeoapifyService {
     let lon: number | undefined;
     let name: string = cityName || cityId;
 
-    if (CURATED_CITY_COORDINATES[cityId]) {
+    const curatedMatch = CITIES_DATA.find((c) => c.id.toLowerCase() === cityId.toLowerCase());
+    if (curatedMatch && curatedMatch.lat !== undefined && curatedMatch.lon !== undefined) {
+      lat = curatedMatch.lat;
+      lon = curatedMatch.lon;
+      name = curatedMatch.name;
+    } else if (CURATED_CITY_COORDINATES[cityId]) {
       lat = CURATED_CITY_COORDINATES[cityId].lat;
       lon = CURATED_CITY_COORDINATES[cityId].lon;
     } else if (cityCache.has(cityId)) {

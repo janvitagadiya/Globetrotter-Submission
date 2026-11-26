@@ -21,7 +21,9 @@ export const CITIES_DATA: City[] = [
     recommendedDurationDays: 4,
     bestTimeToVisit: 'April – October',
     highlights: ['Eiffel Tower', 'Louvre Museum', 'Montmartre & Sacré-Cœur', 'Seine River Cruise', 'Le Marais'],
-    featured: true
+    featured: true,
+    lat: 48.8566,
+    lon: 2.3522
   },
   {
     id: 'tokyo',
@@ -43,7 +45,9 @@ export const CITIES_DATA: City[] = [
     recommendedDurationDays: 5,
     bestTimeToVisit: 'March – May & Sept – Nov',
     highlights: ['Shinjuku Gyoen', 'Shibuya Crossing', 'Senso-ji Temple', 'Tsukiji Outer Market', 'Akihabara'],
-    featured: true
+    featured: true,
+    lat: 35.6762,
+    lon: 139.6503
   },
   {
     id: 'rome',
@@ -65,7 +69,9 @@ export const CITIES_DATA: City[] = [
     recommendedDurationDays: 4,
     bestTimeToVisit: 'April – June & Sept – October',
     highlights: ['Colosseum & Roman Forum', 'Vatican Museums', 'Pantheon', 'Trastevere', 'Trevi Fountain'],
-    featured: true
+    featured: true,
+    lat: 41.9028,
+    lon: 12.4964
   },
   {
     id: 'new-york',
@@ -87,7 +93,9 @@ export const CITIES_DATA: City[] = [
     recommendedDurationDays: 4,
     bestTimeToVisit: 'September – November & April – June',
     highlights: ['Central Park', 'Broadway Theater District', 'Brooklyn Bridge', 'Metropolitan Museum of Art', 'High Line'],
-    featured: true
+    featured: true,
+    lat: 40.7128,
+    lon: -74.0060
   },
   {
     id: 'bali',
@@ -109,7 +117,9 @@ export const CITIES_DATA: City[] = [
     recommendedDurationDays: 6,
     bestTimeToVisit: 'April – October',
     highlights: ['Tegallalang Rice Terraces', 'Uluwatu Cliff Temple', 'Ubud Monkey Forest', 'Mount Batur Sunrise Trek', 'Seminyak Beaches'],
-    featured: true
+    featured: true,
+    lat: -8.4095,
+    lon: 115.1889
   },
   {
     id: 'cape-town',
@@ -131,7 +141,9 @@ export const CITIES_DATA: City[] = [
     recommendedDurationDays: 5,
     bestTimeToVisit: 'November – March',
     highlights: ['Table Mountain Cableway', 'Cape Point & Good Hope', 'Boulders Beach Penguins', 'Kirstenbosch Botanical Gardens', 'V&A Waterfront'],
-    featured: false
+    featured: false,
+    lat: -33.9249,
+    lon: 18.4241
   },
   {
     id: 'kyoto',
@@ -153,7 +165,9 @@ export const CITIES_DATA: City[] = [
     recommendedDurationDays: 3,
     bestTimeToVisit: 'March – May & October – November',
     highlights: ['Fushimi Inari-Taisha', 'Kinkaku-ji (Golden Pavilion)', 'Arashiyama Bamboo Grove', 'Gion Historic District', 'Kiyomizu-dera'],
-    featured: false
+    featured: false,
+    lat: 35.0116,
+    lon: 135.7681
   },
   {
     id: 'barcelona',
@@ -175,7 +189,9 @@ export const CITIES_DATA: City[] = [
     recommendedDurationDays: 4,
     bestTimeToVisit: 'May – June & Sept – October',
     highlights: ['Basílica de la Sagrada Família', 'Park Güell', 'Gothic Quarter (Barri Gòtic)', 'Mercat de la Boqueria', 'Casa Batlló'],
-    featured: false
+    featured: false,
+    lat: 41.3879,
+    lon: 2.1699
   },
   {
     id: 'amsterdam',
@@ -197,7 +213,9 @@ export const CITIES_DATA: City[] = [
     recommendedDurationDays: 3,
     bestTimeToVisit: 'April – September',
     highlights: ['Rijksmuseum', 'Van Gogh Museum', 'Canal Boat Cruise', 'Anne Frank House', 'Jordaan District'],
-    featured: false
+    featured: false,
+    lat: 52.3676,
+    lon: 4.9041
   },
   {
     id: 'banff',
@@ -219,6 +237,8 @@ export const CITIES_DATA: City[] = [
     recommendedDurationDays: 4,
     bestTimeToVisit: 'June – September (Hiking) or Dec – March (Skiing)',
     highlights: ['Lake Louise', 'Moraine Lake & Valley of the Ten Peaks', 'Banff Gondola & Sulphur Mountain', 'Icefields Parkway', 'Johnston Canyon'],
-    featured: false
+    featured: false,
+    lat: 51.1784,
+    lon: -115.5708
   }
 ];

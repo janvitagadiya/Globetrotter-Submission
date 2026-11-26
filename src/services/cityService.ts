@@ -9,7 +9,7 @@ export class CityService implements ICityService {
   async getCities(filters?: CityFilterOptions): Promise<City[]> {
     let results: City[] = [];
 
-    // 1. If a search query is provided, use the local geo dataset as primary source
+    // 1. If a search query is provided, use curated destinations and geography service
     if (filters?.searchQuery && filters.searchQuery.trim()) {
       const query = filters.searchQuery.trim();
       const normalizedQuery = query.toLowerCase();
@@ -22,10 +22,8 @@ export class CityService implements ICityService {
           c.highlights.some((h) => h.toLowerCase().includes(normalizedQuery))
       );
 
-      // 1b. Search the local 170 K+ entry geo dataset prioritized by Detourmap tourism relevance
+      // 1b. Search curated destinations via geography service
       const geoResults = await geographyService.searchDestinations(query);
-      console.log('SEARCH QUERY:', query);
-      console.log('GEO RESULTS:', geoResults.length, geoResults);
 
       if (geoResults.length > 0 || curatedMatches.length > 0) {
         // Merge: curated entries first, then unique geo results
@@ -43,8 +41,6 @@ export class CityService implements ICityService {
       }
     } else {
       // No search query — Explore recommendations
-      // Excludes irrelevant localities, villages, and administrative units.
-      // Prioritizes well-known cities, tourist destinations, islands, and popular regions.
       const recommended = await geographyService.getRecommendedDestinations({
         continent: filters?.continent,
         costLevel: filters?.costLevel,
